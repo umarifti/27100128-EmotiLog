@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme._27100128EmotiLog" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme._27100128EmotiLog" parent="Base.Theme._27100128EmotiLog" />
+
+    <!-- Style for the large emoticon buttons on the main screen -->
+    <style name="EmoticonButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">96dp</item>
+        <item name="android:layout_height">96dp</item>
+        <item name="android:textSize">36sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+</resources>

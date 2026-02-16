@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">EmotiLog</string>
+    <string name="main_subtitle">Tap an emotion to log it</string>
+
+    <string name="emoji_happy">&#x1F60A;</string>
+    <string name="emoji_sad">&#x1F622;</string>
+    <string name="emoji_angry">&#x1F620;</string>
+    <string name="emoji_scared">&#x1F628;</string>
+    <string name="emoji_tired">&#x1F634;</string>
+    <string name="emoji_loved">&#x1F60D;</string>
+
+    <string name="label_happy">Happy</string>
+    <string name="label_sad">Sad</string>
+    <string name="label_angry">Angry</string>
+    <string name="label_scared">Scared</string>
+    <string name="label_tired">Tired</string>
+    <string name="label_loved">Loved</string>
+
+    <string name="view_events">Events List</string>
+    <string name="view_summary">Summary</string>
+    <string name="events_title">Logged Events</string>
+    <string name="summary_title">Emotion Summary</string>
+    <string name="no_events">No emotions logged yet.</string>
+</resources>

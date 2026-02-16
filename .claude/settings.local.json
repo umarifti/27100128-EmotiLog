@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:lums-cs360-web.github.io)"
+    ]
+  }
+}
